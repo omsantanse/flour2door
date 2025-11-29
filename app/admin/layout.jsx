@@ -2,8 +2,8 @@ import AdminLayout from "@/components/admin/AdminLayout";
 import {SignedIn, SignedOut, SignIn} from "@clerk/nextjs"
 
 export const metadata = {
-    title: "GoCart. - Admin",
-    description: "GoCart. - Admin",
+    title: "Flour2Door. - Admin",
+    description: "Flour2Door. - Admin",
 };
 
 export default function RootAdminLayout({ children }) {
